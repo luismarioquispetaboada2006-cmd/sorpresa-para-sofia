@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Una sorpresa para Sofía 💗</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Georgia,serif;color:#653b70;background:linear-gradient(135deg,#ffe2ef,#eee3ff 55%,#fff5df);overflow-x:hidden}
+main{width:min(920px,92%);margin:auto;padding:35px 0 70px;text-align:center;position:relative;z-index:1}
+.hero{padding:38px 18px 28px}.eyebrow{font:700 1rem Arial,sans-serif;letter-spacing:5px;text-transform:uppercase;color:#a45b9e}
+h1{font-size:clamp(3.5rem,15vw,8.5rem);line-height:.88;margin:20px 0 18px;color:#ed4d99;text-shadow:3px 5px 0 #fff,0 12px 25px #d68bc4aa;letter-spacing:2px}
+.subtitle{font:800 clamp(1.35rem,5vw,2.5rem)/1.25 Arial,sans-serif;color:#7652a9;margin:0 auto;max-width:760px}
+.card{background:#ffffffdf;border:2px solid #fff;border-radius:30px;padding:clamp(22px,5vw,42px);margin:25px auto;max-width:760px;box-shadow:0 18px 45px #a46da52b}
+.card h2{font:800 clamp(2.1rem,8vw,4.5rem)/1.05 Arial,sans-serif;color:#d94d9a;margin:0 0 18px}
+.message{font-size:clamp(1.15rem,3.7vw,1.55rem);line-height:1.7;margin:0}
+button{border:0;border-radius:999px;padding:16px 27px;background:linear-gradient(90deg,#ff69a8,#a47ae8);color:white;font-size:1.1rem;font-weight:800;box-shadow:0 8px 20px #c27ebc55;cursor:pointer;margin:12px 6px}
+#surprise{display:none;margin-top:22px;font:700 clamp(1.5rem,5vw,2.5rem)/1.35 Arial,sans-serif;color:#a24c9b}
+.footer{font:700 1rem Arial,sans-serif;color:#986ca0;margin-top:35px}.flower{font-size:clamp(22px,5vw,38px);margin:0 5px}
+.float{position:fixed;bottom:-50px;pointer-events:none;z-index:0;animation:rise linear infinite;opacity:.75}
+@keyframes rise{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){.float{display:none}}
+</style></head>
+<body><main>
+<section class="hero"><div class="eyebrow">Una pequeña sorpresa para ti</div><div class="flower">🌷 ✨ 🦋 ✨ 🌷</div>
+<h1>SOFÍA</h1><p class="subtitle">HOY TAMBIÉN MERECES MUCHOS MOTIVOS PARA SONREÍR 💗</p></section>
+<section class="card"><h2>Un mensajito para ti 🌸</h2>
+<p class="message">Hola, Sofía. No sé exactamente cómo ha sido tu día ni qué cosas están pasando por tu mente, pero quiero recordarte algo: eres una persona valiosa y mereces cosas bonitas. No tienes que estar feliz todo el tiempo; está bien tener días difíciles. Ojalá esta pequeña sorpresa te regale aunque sea una sonrisita. 💕</p></section>
+<section class="card"><h2>Abre tu sorpresa 🎁</h2><p class="message">Preparé algo pequeñito para alegrarte un poquito el día.</p>
+<button onclick="showSurprise()">Toca aquí, Sofía 💌</button>
+<div id="surprise">¡Que nunca te falten razones para volver a sonreír! 🌈💖<br><span style="font-size:.72em">Te mereces momentos tranquilos, bonitos y llenos de alegría. 🦋</span></div></section>
+<div class="flower">🌼 🌸 🌺 🌷 🌼</div><p class="footer">Hecho con cariño, especialmente para Sofía 💗</p>
+</main>
+<script>
+function showSurprise(){const s=document.getElementById('surprise');s.style.display='block';s.scrollIntoView({behavior:'smooth',block:'center'});}
+const symbols=['💗','🌸','🦋','✨','🌷'];for(let i=0;i<18;i++){const el=document.createElement('div');el.className='float';el.textContent=symbols[i%symbols.length];el.style.left=(Math.random()*100)+'vw';el.style.animationDuration=(9+Math.random()*10)+'s';el.style.animationDelay=(-Math.random()*15)+'s';el.style.fontSize=(18+Math.random()*20)+'px';document.body.appendChild(el);}
+</script></body></html>
